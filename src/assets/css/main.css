@@ -6,6 +6,7 @@
   --subtext: #97b8a7;                          /* green, secondary text */
   --emphasis: #e39a7b;                         /* clay, bold text and hover */
   --highlight: rgba(198, 210, 186, 0.35);      /* pale green behind text */
+  --highlight-title: rgba(151, 184, 167, 0.65); /* brighter green, behind the top bar and Syllabus */
   --panel: #161816;                            /* code blocks, menu, table heads */
   --line: #3b423d;                             /* borders */
   --sans: Helvetica, 'Helvetica Neue', Arial, sans-serif;
@@ -40,13 +41,14 @@ body {
   justify-content: space-between;
   gap: 0.25rem 2rem;
   padding: 0.75rem 2rem;
-  background: var(--bg);
-  border-bottom: 1px solid var(--line);
+  /* green band across the whole bar, on the page color so text scrolling under it stays hidden */
+  background: linear-gradient(var(--highlight-title), var(--highlight-title)), var(--bg);
 }
 
 .site-title {
-  font-size: 1rem;
+  font-size: 1.3rem;
   font-weight: 700;
+  -webkit-text-stroke: 0.4px currentColor; /* a little heavier than Helvetica Bold */
   margin: 0;
   color: var(--text);
   text-decoration: none;
@@ -54,7 +56,7 @@ body {
 }
 
 .site-title:hover {
-  color: var(--emphasis);
+  text-decoration: underline;
 }
 
 /* Navigation */
@@ -70,7 +72,7 @@ body {
   display: block;
   padding: 0.5rem 0.75rem;
   text-decoration: none;
-  color: var(--subtext);
+  color: var(--text);
   transition: all 0.3s ease;
   position: relative;
   white-space: nowrap;
@@ -79,12 +81,17 @@ body {
 }
 
 .nav-item:hover {
-  color: var(--emphasis);
+  text-decoration: underline;
 }
 
 .nav-item.active {
-  color: var(--text);
   text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.35em;
+}
+
+.nav-item.active .nav-text {
+  font-weight: 700;
 }
 
 .nav-item.external::after {
@@ -139,6 +146,19 @@ body {
   margin-top: 1.5rem;
   margin-bottom: 0.5rem;
   color: var(--text);
+}
+
+/* Syllabus page: section titles sit on the green highlight, like the slide
+   titles. The first one, "Syllabus", is larger and on a brighter green. */
+.syllabus h2 {
+  background: var(--highlight);
+  padding: 0.5rem 0.75rem;
+  line-height: 1.3;
+}
+
+.syllabus h2:first-of-type {
+  font-size: 1.6rem;
+  background: var(--highlight-title);
 }
 
 .content-article strong {
@@ -358,6 +378,11 @@ pre code {
     flex-direction: column;
     align-items: flex-start;
     padding: 1rem 1.5rem;
+  }
+
+  .site-title {
+    font-size: min(1.1rem, 4.1vw);
+    white-space: normal;
   }
 
   .nav-items {
@@ -586,6 +611,12 @@ pre code {
 }
 
 @media (max-width: 600px) {
+  /* Wide tables scroll inside their own box instead of moving the page */
+  .content-article table {
+    display: block;
+    overflow-x: auto;
+  }
+
   .project-grid {
     grid-template-columns: 1fr;
   }
@@ -600,6 +631,7 @@ pre code {
     --subtext: #444;
     --emphasis: #000;
     --highlight: #eee;
+    --highlight-title: #d5e0da;
     --panel: #f5f5f5;
     --line: #ccc;
   }

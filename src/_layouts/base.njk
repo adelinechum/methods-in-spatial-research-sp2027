@@ -7,10 +7,11 @@
   <meta name="description" content="{{ description or site.description }}">
 
   <link rel="stylesheet" href="/assets/css/main.css">
+  <link rel="stylesheet" href="/assets/css/layout.css">
 </head>
-<body>
+<body class="site{% if home %} home{% elif wide %} wide{% endif %}">
   <header class="site-header">
-    <a href="/" class="site-title">{{ site.title }}</a>
+    <a href="/" class="site-title">{{ site.title | replace("Spring 2027", '<span class="term">Spring 2027</span>') | safe }}</a>
     <nav class="main-nav">
       <div class="nav-items">
         <a href="/" class="nav-item{% if page.url == '/' %} active{% endif %}">

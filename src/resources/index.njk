@@ -1,13 +1,10 @@
 ---
 layout: base.njk
 title: Resources
+wide: true
 ---
-<ul class="content-list">
-{% for resource in collections.resources %}
-  <li class="content-list-item">
-    <a href="{{ resource.url }}">
-      {{ resource.data.title }}
-    </a>
-  </li>
+<ul class="rows">
+{% for t in collections.resources %}
+  <li><a href="{{ t.url }}"><span class="row-title">{{ t.data.title }}</span></a></li>
 {% endfor %}
 </ul>

@@ -1,14 +1,10 @@
 ---
 layout: base.njk
 title: Assignments
+wide: true
 ---
-<ul class="content-list">
-{% for assignment in collections.assignments %}
-  <li class="content-list-item">
-    <a href="{{ assignment.url }}">
-      <span class="sequence">{{ assignment.data.sequence }}.</span>
-      {{ assignment.data.title }}
-    </a>
-  </li>
+<ul class="rows">
+{% for t in collections.assignments %}
+  <li><a href="{{ t.url }}"><span class="when">Assignment {{ t.data.sequence }}</span><span class="row-title">{{ t.data.title }}</span></a></li>
 {% endfor %}
 </ul>

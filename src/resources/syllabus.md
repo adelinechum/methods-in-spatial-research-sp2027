@@ -2,6 +2,37 @@
 title: Methods in Spatial Research
 cat: syllabus
 published: true
+# Short list shown under each lecture title at the top of the home page.
+# Full citations and notes are in the weekly schedule further down this file.
+todo:
+  "1/22":
+    - "In class: group map critiques"
+  "1/29":
+    - "Corner, “The Agency of Mapping”"
+    - "Couclelis, “People Manipulate Objects (but Cultivate Fields)”"
+    - "Cooper, “Drawing Deserts, Making Worlds”"
+    - "Two or three examples from the <a href='/resources/precedents-examples/'>precedents page</a>"
+    - "Optional: Rankin, “Introduction: Territory and the Mapping Sciences”"
+  "2/05":
+    - "Baics and Meisterlin, “Zoning Before Zoning”"
+    - "Wilson, “The Cartography of W.E.B. Du Bois’s Color Line”"
+    - "Digital Scholarship Lab, <a href='https://dsl.richmond.edu/panorama/redlining/'><em>Mapping Inequality</em></a>"
+  "2/12":
+    - "House, <a href='https://urbanomnibus.net/2019/05/stalking-smart-city/'>“Stalking the Smart City”</a>"
+    - "Folder, <a href='http://www.italianlimes.net/'><em>Italian Limes</em></a>"
+    - "Ferrari, Pasqual, and Bagnato, <em>A Moving Border</em> (selections)"
+    - "Williams et al., “Digital Matatus”"
+    - "Optional: Kim, “Mapping the Unmapped”"
+    - "Optional: Lauriault and Wood, “GPS Tracings”"
+  "2/19":
+    - "Kurgan, “Mapping Considered as a Problem of Theory and Practice”"
+    - "Review from week 2: Couclelis, “People Manipulate Objects”"
+  "2/26":
+    - "Watch: <a href='https://dsrny.com/project/in-plain-sight'><em>In Plain Sight</em></a>"
+    - "Serkez, <a href='https://www.nytimes.com/interactive/2020/10/02/opinion/amazon-under-threat.html'>“Every Place Under Threat”</a>"
+    - "Plumer, Popovich, and Palmer, <a href='https://www.nytimes.com/interactive/2020/08/24/climate/racism-redlining-cities-global-warming.html'>“How Decades of Racist Housing Policy Left Neighborhoods Sweltering”</a>"
+  "3/26":
+    - "All of your assignments combined in one PDF"
 ---
 
 ![sample maps](/resources/images/header_img.png)
@@ -12,12 +43,12 @@ From left: [Denis Wood. 2011. "Everything Sings: Maps for a Narrative Atlas" via
 
 Spring 2027  
 ARCH A4407, call number 15637  
-Friday 9-11 AM, Session A (six weeks)  
+Friday 9-11 AM, Session A  
 1.5 credits  
 300 Buell South
 
 {# TODO 2027: instructor email and office hours link #}
-Adeline Chum  
+adeline chum  
 Office hours by appointment.
 
 ## Description
@@ -194,6 +225,8 @@ Students are welcome to use AI tools in the class, except for the purpose of:
 - Asking an LLM to analyze data for you. This is only permissible if complemented with a robust human analysis.
 
 Uses of AI in these ways are counter to the critical objectives in this class. Work that uses AI in these ways, and in other ways that the instructor determines are counter to the objectives of the class, will not be awarded points.
+
+All use of AI must be reported. It must be disclosed, acknowledged, and cited in the assignment: name the tool and say what you used it for. AI output can be inaccurate, biased, or outdated, so check it critically. You remain fully responsible for the work you submit. Ask the instructor before using AI if you are unsure whether a use is allowed. Failure to follow this policy may constitute academic misconduct. See also [GSAPP's guidance on AI](https://www.arch.columbia.edu/artificial-intelligence-at-gsapp).
 
 ## Software
 

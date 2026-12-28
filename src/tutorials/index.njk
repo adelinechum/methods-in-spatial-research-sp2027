@@ -1,14 +1,14 @@
 ---
 layout: base.njk
 title: Tutorials
+wide: true
 ---
-<ul class="content-list">
-{% for tutorial in collections.tutorials %}
-  <li class="content-list-item">
-    <a href="{{ tutorial.url }}">
-      <span class="sequence">{{ tutorial.data.sequence }}.</span>
-      {{ tutorial.data.title }}
-    </a>
+<ol class="grid">
+{% for t in collections.tutorials %}
+  <li class="card">
+    <a href="{{ t.url }}"><img src="/assets/cards/t{{ t.data.sequence }}.jpg" alt="">
+    <p class="when">Tutorial {{ t.data.sequence }}</p>
+    <h3>{{ t.data.title }}</h3></a>
   </li>
 {% endfor %}
-</ul>
+</ol>

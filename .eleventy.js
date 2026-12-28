@@ -35,7 +35,7 @@ module.exports = function(eleventyConfig) {
 
   // Global data
   eleventyConfig.addGlobalData("site", {
-    title: "Methods in Spatial Research",
+    title: "Methods in Spatial Research Spring 2027",
     description: "A4407 Spring 2027 - GSAPP Columbia University"
   });
 
@@ -81,6 +81,36 @@ module.exports = function(eleventyConfig) {
     return collectionApi.getFilteredByGlob("./src/resources/*.md")
       .filter(item => item.data.cat === 'syllabus')
       .filter(item => item.data.published !== false);
+  });
+
+  // Splits the syllabus page at its headings so the home page can lay it out
+  eleventyConfig.addFilter("syllabusParts", function(html) {
+    const cut = (h, tag) => {
+      const bits = h.split(new RegExp(`<${tag}[^>]*>(.*?)</${tag}>`));
+      const out = [];
+      for (let i = 1; i < bits.length; i += 2) out.push({ title: bits[i], html: bits[i + 1] });
+      return { before: bits[0], parts: out };
+    };
+    const top = cut(html, "h2");
+    const get = t => top.parts.find(p => p.title.startsWith(t));
+    const facts = [...get("Syllabus").html.matchAll(/<p>([\s\S]*?)<\/p>/g)].flatMap(m => m[1].split(/<br\s*\/?>/)).map(x => x.trim()).filter(Boolean);
+    const rows = [...get("Course Overview").html.matchAll(/<tr>([\s\S]*?)<\/tr>/g)].slice(1)
+      .map(r => [...r[1].matchAll(/<td[^>]*>([\s\S]*?)<\/td>/g)].map(c => c[1].trim()));
+    const week = get("Weekly Schedule");
+    const w = cut(week.html, "h3");
+    week.html = w.before;
+    week.weeks = w.parts.map(p => { const b = p.title.split("|").map(x => x.trim()); return { date: b[0], week: b.length > 2 ? b[1] : "", topic: b[b.length - 1], html: p.html }; });
+    return { before: top.before, facts, rows, sections: top.parts.filter(p => !/^(Syllabus|Course Overview)/.test(p.title)) };
+  });
+
+  // "Tutorial 4 OR Tutorial 5" -> links
+  eleventyConfig.addFilter("dueLinks", function(text, items) {
+    const kind = /Assignment/.test(text) ? "Assignment" : "Tutorial";
+    return [...text.matchAll(/\d+/g)].map(m => {
+      const hit = (items || []).find(i => String(i.data.sequence) === m[0]);
+      const label = `${kind} ${m[0]}`;
+      return hit ? `<a href="${hit.url}">${label}</a>` : `<span>${label}</span>`;
+    }).join(/ OR /.test(text) ? " or " : " and ");
   });
 
   // Filters
