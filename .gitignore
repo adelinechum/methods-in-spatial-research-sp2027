@@ -1,0 +1,8 @@
+.claude
+node_modules/
+_site/
+.cache/
+*.log
+.DS_Store
+CLAUDE.md
+test/

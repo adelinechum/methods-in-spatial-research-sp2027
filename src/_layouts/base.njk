@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% if title %}{{ title }} - {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ description or site.description }}">
+
+  <link rel="stylesheet" href="/assets/css/main.css">
+</head>
+<body>
+  <header class="site-header">
+    <a href="/" class="site-title">{{ site.title }}</a>
+    <nav class="main-nav">
+      <div class="nav-items">
+        <a href="/" class="nav-item{% if page.url == '/' %} active{% endif %}">
+          <span class="nav-text">Home</span>
+        </a>
+        <a href="/tutorials/" class="nav-item{% if '/tutorials/' in page.url %} active{% endif %}">
+          <span class="nav-text">Tutorials</span>
+        </a>
+        <a href="/assignments/" class="nav-item{% if '/assignments/' in page.url %} active{% endif %}">
+          <span class="nav-text">Assignments</span>
+        </a>
+        <a href="/resources/" class="nav-item{% if '/resources/' in page.url %} active{% endif %}">
+          <span class="nav-text">Resources</span>
+        </a>
+        <a href="https://miro.com/app/board/uXjVE_GtATU=/?share_link_id=30108817677" class="nav-item external" target="_blank" rel="noopener noreferrer">
+          <span class="nav-text">Miro</span>
+        </a>
+        {# TODO 2027: put in the real links, then delete this line and the closing line below to show these tabs
+        <a href="https://drive.google.com/TODO-2027-course-drive" class="nav-item external" target="_blank" rel="noopener noreferrer">
+          <span class="nav-text">Drive</span>
+        </a>
+        <a href="https://calendar.app.google/TODO-2027-office-hours" class="nav-item external" target="_blank" rel="noopener noreferrer">
+          <span class="nav-text">Office Hours</span>
+        </a>
+        #}
+      </div>
+    </nav>
+  </header>
+
+  <main class="site-main">
+    {% if title and showTitle !== false %}
+    <h1 class="page-title">{{ title }}</h1>
+    {% endif %}
+    {{ content | safe }}
+  </main>
+
+  <div id="interactive-overlay" class="interactive-overlay" aria-hidden="true">
+    <button id="interactive-close" class="interactive-close">× Close</button>
+    <iframe id="interactive-frame" src="about:blank" frameborder="0" allowfullscreen></iframe>
+  </div>
+
+  <script>
+    (function () {
+      var overlay = document.getElementById('interactive-overlay');
+      var frame = document.getElementById('interactive-frame');
+      var closeBtn = document.getElementById('interactive-close');
+
+      document.addEventListener('click', function (e) {
+        var btn = e.target.closest('.launch-interactive');
+        if (btn) {
+          frame.src = btn.dataset.src;
+          overlay.removeAttribute('aria-hidden');
+          overlay.classList.add('active');
+          document.body.style.overflow = 'hidden';
+        }
+      });
+
+      function closeOverlay() {
+        overlay.setAttribute('aria-hidden', 'true');
+        overlay.classList.remove('active');
+        frame.src = '';
+        document.body.style.overflow = '';
+      }
+
+      closeBtn.addEventListener('click', closeOverlay);
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') closeOverlay();
+      });
+    })();
+  </script>
+</body>
+</html>
