@@ -159,7 +159,7 @@ You do not need to map all of Manhattan but rather should find a location that i
 ## Assignment
 
 Research and obtain a scanned map, georeference it, and then digitize selected features in order to produce a new map that has a different focus or narrative.  
-More details over at [Assignment 2](/assignments/assignment02/).
+More details over at [Assignment 3](/assignments/assignment03/).
 
 ---
 Module by Dare Brawley, fall 2021. Updated by Adam Vosburgh, spring 2026. 

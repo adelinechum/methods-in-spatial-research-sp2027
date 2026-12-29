@@ -1,5 +1,5 @@
 ---
-title: "Collecting & Mapping"
+title: "Selective Digitization"
 date: "2027-01-01"
 author: Dare Brawley and Adam Vosburgh
 sequence: 3
@@ -7,64 +7,47 @@ cat: assignment
 published: true
 ---
 
-### Due: 2/19
+### Due: 2/12
 
 ### What
 
-Complete either tutorial 4 or 5, and complete the corresponding assignment:
+Research and obtain a scanned map, georeference it, and then digitize selected features in order to produce a new map that has a different focus or narrative.
 
-## Tutorial 4: Making Data from Field Observations
+Think strategically about your basemap: What context is needed to understand the focus of your map?
 
-Create a vector dataset of point locations through field work using the GPS receiver of a cell phone. The points should represent the locations of some *thing* (object, phenomena, landmark) that you encounter in the immediate surroundings of your everyday life or significant points along some kind of *path* (route, invisible border, etc). Design a map using the dataset you created.
-
-Note: you may *not* use maptiles (Stamen, Open Street Maps, XYZ Tiles) as the basemap for this assignment but must instead locate data to design your own basemap (or design your map in such a way that a basemap isn't necessary...). See suggestions below for places to look for basemap datasets for NYC, if you are not in NYC then look for similar open data portals for your municipality.
-
-### How
-
-After you have a grasp on the process of setting up a form to collect data as outlined in tutorial 4:
-
-- Decide on what you would like to collect data about. (Choose a location you can easily travel to and where you will feel comfortable being in public space.)
-- Write out what information you would like to collect about each point location (these will become the fields in the attribute table of the new dataset you are creating)
-- Design a form to collect point locations and each of the attribute fields you are interested in 
-- Go out into the world and collect your data.
-- Export it as a CSV file, and create a map of it in QGIS
+Write a pithy 2 sentence summary of your map's intended argument (think of this as something like gallery text that might accompany a work of art).
 
 ### Requirements
 
-- Collect ten to fifteen data points, or as many as is necessary to convey what you hope to show in your map.
-- Design a map that uses a graphic/visual approach which is related in some way to the data it is depicting OR some aspect of the experience of collecting that data (draw on precedent projects !)
-- In assembling data for your basemap you might look to:
-  - NYC Open Data, [NYC Planimetric Database](https://data.cityofnewyork.us/browse?q=planimetric%20database)
-  - NYC Open Data, [NYC Street Trees](https://data.cityofnewyork.us/Environment/2015-Street-Tree-Census-Tree-Data/uvpi-gqnh)
-  - NYC Open Data, [NYC curblines](https://data.cityofnewyork.us/dataset/Curbs/ikvd-dex8)
-  - NYC Open Data [homepage](https://opendata.cityofnewyork.us/)
+- Your final work must be a designed map composition in a single image with a 16:9 aspect ratio (1920x1080 pixels).
+- Select one of the map examples discussed thus far during class (look back at lecture slides and/or examples from the [precedents page](/resources/precedents-examples/)) and imitate some aspect of its graphic style when designing the map of digitized features. This is the best way to learn and practice designing beautiful maps.
 
-### Reference
-For reference, look at the precedent projects we reviewed on the Miro board in Class 4.
+- Your designed map composition must include:
+  - title
+  - legend
+  - scale bar (or two depending on whether you show your map at the same scale...)
+  - north arrow (your map doesn't need to have north pointing vertically...)
+  - citations for all data sources (please use Chicago style or an equivalent)
+  - projection used
+  - your name
 
-### Other tools
-If you prefer to use another tool mentioned in the "Making Data from Field Observations" tutorial, such as Field Papers, that is more than welcome. Just note that the expectation will still be to design a map with your observations, and to design the accompanying basemap. That may mean digitizing the collected features, or some other thought method that results in a final designed map.
+### Submission
 
-## Tutorial 5: Using Data from the US Census
+- Upload your designed map & a copy of the scanned map you georeferenced:
+  - as a single pdf to Canvas (the PDF should include your 2 sentence summary on a third page)
+  - add your map & the original scanned map (as well as your 2 sentence summary) to the Miro board under Assignment 3
 
-Construct and map a metric you created using data from the US Census. In our tutorial, we created a sample size vs estimated population percentage using two different datasets, and mapped that result with graduated fill (this is called a Choropleth map). Please choose at least one additional dataset (or a different table from our demographic dataset we downloaded) from the US Census, and create a new metric that you can map using the same method. This does not have to be related to sample size in the way that we completed the tutorial. Feel free to construct an entirely different map using an entirely different geometry.
 
-Note: you may *not* use maptiles (Stamen, Open Street Maps, XYZ Tiles) as the basemap for this assignment but must instead locate data to design your own basemap (or design your map in such a way that a basemap isn't necessary...). See suggestions above for places to look for basemap datasets for NYC, if you are not in NYC then look for similar open data portals for your municipality.
+### Resources
 
-### How
+Here are a few good resources for finding scanned maps:
 
-- Create a new metric that you can map using the same method as the tutorial with two datasets from the US Census, at least one of them must be new.
-- Check the bottom of tutorial 5 under **Challenge** for a suggestion of some datasets that you might think to add.
 
-### Requirements
-- The dataset that you add must be from the US census.
-- As usual, add a two sentence summary of your map and argument to your pdf upload.
-- Design a map that is visually clear and makes an argument that someone unacquainted with the data could see.
-- Your map does not have to provide answers - but can rather ask more precise questions. Feel free to also zoom in a specific area if you think that that aids your argument.
-
-# Submission
-
-Complete either tutorial 4 or 5, complete the corresponding assignment, and:
-
-- Upload your designed map as a single pdf to Canvas (the PDF should include your 2 sentence summary on an additional page)
-- Add your map to the Miro board
+- [Columbia Geodata Portal](https://geodata.library.columbia.edu)
+- [Columbia Lehman Library Map Collection](https://library.columbia.edu/libraries/maps.html)
+- [NYPL Map Division](https://www.nypl.org/about/divisions/map-division)
+- [David Rumsey Historical Map Collection](https://www.davidrumsey.com)
+- [Map collections at the Library of Congress](https://www.loc.gov/maps/)
+- [Perry-Castañeda Map Collection at the University of Texas](https://maps.lib.utexas.edu/maps/)
+- [Leventhal Map & Education Center at the Boston Public Library](https://collections.leventhalmap.org/)
+- [Historical topographic maps from the U.S. Geological Survey (TopoView)](https://ngmdb.usgs.gov/topoview/)

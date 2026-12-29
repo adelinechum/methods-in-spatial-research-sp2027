@@ -60,7 +60,7 @@ This is a six-week "making & doing" workshop course open to students across Colu
 
 ## Who this course is for
 
-**As a standalone course.** Methods in Spatial Research is complete on its own. Students from policy, public health, journalism, and the social sciences are welcome to bring questions from their own fields into the weekly assignments. Assignment 1 asks you to work on a place other than New York City, and you are encouraged to work on places and questions you know well.
+**As a standalone course.** Methods in Spatial Research is complete on its own. Students from policy, public health, journalism, and the social sciences are welcome to bring questions from their own fields into the weekly assignments. Assignment 2 asks you to work on a place other than New York City, and you are encouraged to work on places and questions you know well.
 
 **Alongside Conflict Urbanism.** This course provides the methods background for [Conflict Urbanism](https://c4sr.columbia.edu/courses/conflict-urbanism) (ARCH A4890), a seminar on conflict and cities taught at the Center for Spatial Research, for students with no prior mapping experience. Students taking both can use the assignments here to start on the datasets and places they plan to work with in that seminar. Please let the instructor know in the first week if you are enrolled in both.
 
@@ -83,12 +83,12 @@ After completing the course participants will:
 | Date | Week | Topic | Tutorial due | Assignment due |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
 | 1/22 | 1 | Introduction to Critical GIS + Spatial Data Types | | |
-| 1/29 | 2 | Cartographic Projections + Mapping Existing Datasets | Tutorial 1 & 2 | Assignment 0 |
-| 2/05 | 3 | Making Data from Archives | | Assignment 1 |
-| 2/12 | 4 | Making Data from Observation & Sensing | Tutorial 3 | Assignment 2 |
-| 2/19 | 5 | Making Data from Satellites | Tutorial 4 OR Tutorial 5 | Assignment 3 |
-| 2/26 | 6 | Maps & Narrative | Tutorial 6 OR Tutorial 7 | Assignment 4 |
-| 3/26 | | Portfolio Due | | Assignment 5 (for extra credit) |
+| 1/29 | 2 | Cartographic Projections + Mapping Existing Datasets | Tutorial 1 & 2 | Assignment 1 |
+| 2/05 | 3 | Making Data from Archives | | Assignment 2 |
+| 2/12 | 4 | Making Data from Observation & Sensing | Tutorial 3 | Assignment 3 |
+| 2/19 | 5 | Making Data from Satellites | Tutorial 4 OR Tutorial 5 | Assignment 4 |
+| 2/26 | 6 | Maps & Narrative | Tutorial 6 OR Tutorial 7 | Assignment 5 |
+| 3/26 | | Portfolio Due | | Assignment 6 (for extra credit) |
 
 ## Weekly Schedule, Readings, & Assignments
 
@@ -104,7 +104,7 @@ Group map critiques. Examples to be distributed during class.
 
 ### 1/29 | Week 2 | Cartographic Projections + Mapping Existing Datasets
 
-#### Assignment 0 due – NYC Trees
+#### Assignment 1 due – NYC Trees
 
 #### Readings
 
@@ -120,7 +120,7 @@ Optional: Rankin, William. "Introduction: Territory and the Mapping Sciences" in
 
 ### 2/05 | Week 3 | Making Data from Archives
 
-#### Assignment 1 due – Intentional Re/Mis Use
+#### Assignment 2 due – Intentional Re/Mis Use
 
 #### Readings
 
@@ -139,7 +139,7 @@ Digital Scholarship Lab, University of Richmond. *Mapping Inequality.* 2015-ongo
 
 ### 2/12 | Week 4 | Making Data from Observation & Sensing
 
-#### Assignment 2 due – Selective Digitization
+#### Assignment 3 due – Selective Digitization
 
 #### Readings
 
@@ -157,7 +157,7 @@ Optional: Lauriault, Tracey P., and Jeremy Wood. "GPS Tracings – Personal Cart
 
 ### 2/19 | Week 5 | Making Data from Satellites
 
-#### Assignment 3 due – Collecting & Mapping
+#### Assignment 4 due – Collecting & Mapping
 
 #### Readings
 
@@ -167,7 +167,7 @@ Kurgan, Laura. "Mapping Considered as a Problem of Theory and Practice." 2013.
 
 ### 2/26 | Week 6 | Maps & Narrative (last class)
 
-#### Assignment 4 due – Making Data from Satellites or Aerial Imagery
+#### Assignment 5 due – Making Data from Satellites or Aerial Imagery
 
 #### Readings
 
@@ -185,17 +185,17 @@ Columbia University Libraries provides access to NYTimes.com for all students. S
 ### 3/26 | Mapping Portfolio Due
 
 Combine all of your assignments in one PDF. This is also your chance to catch up on assignments that may have stumped you, or refine them now that you have better control of the software.
-Add a title to the top of each page with the assignment number, which tutorial it follows (for assignments 3, 4, and 5) and your two sentence summary.
+Add a title to the top of each page with the assignment number, which tutorial it follows (for assignments 4, 5, and 6) and your two sentence summary.
 
 If you are missing any assignments on Canvas, or have updated the maps, please upload them there as well.
 
 All assignments are graded on completion. That said, they must answer the prompts laid out in each of the assignments, contain relevant elements of the map (like legends), and most importantly, **use the tools taught in the relevant tutorials.**
 
-Assignment 5 is available for those who would like an extra credit point (as described below).
+Assignment 6 is available for those who would like an extra credit point (as described below).
 
 ## Class Requirements and Grading
 
-There are a total of 12 possible points. Attendance at each session, each assignment, and in-class contribution count for one point each.
+There are a total of 12 possible points. Attendance at each session, each of Assignments 1 to 5, and in-class contribution count for one point each.
 12 points is a HP, 10 points is a P, 8 points is a LP, and anything below that is a F.
 
 {# TODO 2027: non-GSAPP students' schools may use letter grades; confirm the conversion with the registrar. #}
@@ -206,13 +206,13 @@ Attendance at all six class sessions is required. Per GSAPP policy, students who
 **In-class participation (1 point)**
 You are expected to give engaged and generous participation in class discussions and in critique workshops with your peers.
 
-**Assignments + Portfolio (5 points, 1 point each)**
+**Assignments + Portfolio (5 points, 1 point for each of Assignments 1 to 5)**
 Weekly map assignments will allow you to apply the skills acquired via tutorials and begin to experiment with creative applications of spatial methods. Map assignments are completed over the six weeks of the course and are intended to be limited in scope; experimental; and geared towards learning and creative engagement rather than demonstrating advanced skills. Assignment descriptions can be found on the assignments tab of the course site.
 
-After the final course session you will assemble your map assignments into a single document, portfolio, or atlas.
+After the final course session you will assemble your map assignments into a single document, portfolio, or atlas. The portfolio is required and does not have a separate point.
 
 **Extra Credit (1 point each)**
-Extra credit will be given for the completion of Assignment 5, and additional extra credit can be assigned by the instructor in the event that a student has a LP or F.
+Extra credit will be given for the completion of Assignment 6, and additional extra credit can be assigned by the instructor in the event that a student has a LP or F.
 
 ## AI Policy
 

@@ -1,53 +1,70 @@
 ---
-title: "Selective Digitization"
+title: "Intentional Re/Mis Use"
 date: "2027-01-01"
-author: Dare Brawley and Adam Vosburgh
+author: Dare Brawley
 sequence: 2
 cat: assignment
 published: true
 ---
 
-### Due: 2/12
 
-### What
+### Due: 2/05
 
-Research and obtain a scanned map, georeference it, and then digitize selected features in order to produce a new map that has a different focus or narrative.
 
-Think strategically about your basemap: What context is needed to understand the focus of your map?
+*"Data are always collected for a specific purpose, by a combination of people, technology, money, commerce, and government."* (Kurgan 2013, 35)
+
+### The main task
+
+Find two digital spatial datasets about a place (that is **not** New York City) that are related to a topic that interests you and have some relevance to one another. Create a single map which uses these two datasets together to make an argument that was likely not intended by the original creator(s) of either dataset.
 
 Write a pithy 2 sentence summary of your map's intended argument (think of this as something like gallery text that might accompany a work of art).
 
-### Requirements
+### Requirements and considerations
 
-- Your final work must be a designed map composition in a single image with a 16:9 aspect ratio (1920x1080 pixels).
-- Select one of the map examples discussed thus far during class (look back at lecture slides and/or examples from the [precedents page](/resources/precedents-examples/)) and imitate some aspect of its graphic style when designing the map of digitized features. This is the best way to learn and practice designing beautiful maps.
+- The place you select must be somewhere that you have lived and/or spent a significant enough amount of time to know something about lived experience there.
+- Investigate the origins of your two datasets. Some starting points to cover (at a minimum): who made the data? what is/was the intended use(s) of the data? when was the data made? how was it made?
+- Craft an argument through the juxtaposition, overlay, or presentation of the two datasets together in a map. This argument should try to in some way alter, stretch, or subvert the originally intended use of one or both datasets.
+- Research the appropriate projected coordinate reference system to use for your chosen place, reproject your data and map canvas accordingly (see tutorial 1)
+- Consider the role that the title and other map elements can play in assisting you in making your argument clear.
+- As you design your map choose one of the projects we have looked at thus far in class as a visual precedent (see the [lecture slides](/resources/lecture-slides/), examples on Miro boards, as well as the precedents page [here](/resources/precedents-examples/)), and imitate some aspect of its graphic style.
 
-- Your designed map composition must include:
+
+### Format
+
+- Your final map must be a designed map composition on a single slide with a 16:9 aspect ratio.
+- Your designed map composition must thoughtfully include:
   - title
   - legend
-  - scale bar (or two depending on whether you show your map at the same scale...)
-  - north arrow (your map doesn't need to have north pointing vertically...)
-  - citations for all data sources (please use Chicago style or an equivalent)
+  - scale bar
+  - north arrow (your map doesn't need to have north be pointing vertically...)
+  - citations for all data sources
   - projection used
   - your name
 
 ### Submission
 
-- Upload your designed map & a copy of the scanned map you georeferenced:
-  - as a single pdf to Canvas (the PDF should include your 2 sentence summary on a third page)
-  - add your map & the original scanned map (as well as your 2 sentence summary) to the Miro board under Assignment 2
+Upload your map:
 
+- as a PDF document to Canvas (the PDF should include your 2 sentence summary on a second page)
+- add it to the Miro board under Assignment 2 (with your gallery text as an annotation below your map)
 
-### Resources
+### Starting points/guidance
 
-Here are a few good resources for finding scanned maps:
+For sources for spatial datasets see:
+- [Columbia Library Geodata Portal](https://geodata.library.columbia.edu)
+- Local and State Government operated Open Data Portals
+- University Mapping and/or Research Centers. For example:
+  - [Eviction Lab. "Eviction Filing Rate & Evictions Rate." Princeton University](https://evictionlab.org/map/)
+  - [Beirut Urban Lab, "Beirut Built Environment Database"](https://www.beiruturbanlab.com/en/Details/561)
 
+A general rule of thumb for finding data: think about who would have the motivation (and the money/resources) to create the dataset you are looking for then try to research that entity.
 
-- [Columbia Geodata Portal](https://geodata.library.columbia.edu)
-- [Columbia Lehman Library Map Collection](https://library.columbia.edu/libraries/maps.html)
-- [NYPL Map Division](https://www.nypl.org/about/divisions/map-division)
-- [David Rumsey Historical Map Collection](https://www.davidrumsey.com)
-- [Map collections at the Library of Congress](https://www.loc.gov/maps/)
-- [Perry-Castañeda Map Collection at the University of Texas](https://maps.lib.utexas.edu/maps/)
-- [Leventhal Map & Education Center at the Boston Public Library](https://collections.leventhalmap.org/)
-- [Historical topographic maps from the U.S. Geological Survey (TopoView)](https://ngmdb.usgs.gov/topoview/)
+I suggest working with vector datasets for this assignment (but not required). When looking for vector geospatial data you should be looking for one of these file types:
+  - shapefile
+  - geojson
+  - KML/KMZ
+  - a csv with latitude and longitude coordinates (review tutorial 1 for how to open something like this)
+
+If you plan to use raster data you should be looking for something with a '.tif' format or that is called a 'geoTIFF' or 'geoJPG'
+
+[This guide](https://www.bu.edu/haa/files/2018/12/Gallery-Text-at-the-V-and-A-Ten-Point-Guide-Aug-2013.pdf) to writing clear gallery text from the Victoria & Albert Museum is perhaps helpful in composing your map description.
