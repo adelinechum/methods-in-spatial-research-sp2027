@@ -108,7 +108,21 @@ body { font-size: 1.125rem; line-height: 1.55; overflow-x: clip; }
 @media (max-width: 600px) { .site .site-title { font-size: min(1.6rem, 6.4vw); max-width: 11em; } }
 @media (hover: none) { .site .card img { filter: grayscale(1) brightness(.9); } }
 
-/* Six weeks as a list, on the same columns as the syllabus */
+/* Tabs stay on one line with the title. If you add a tab, check that the bar still fits */
+@media (min-width: 961px) {
+  .site .site-title { font-size: clamp(1.25rem, 2.15vw, 1.7rem); }
+  .site .site-header { gap: 0 1.5rem; }
+  .site .nav-items { flex-wrap: nowrap; gap: 0; margin-right: -0.6rem; }
+  .site .nav-item { padding-inline: 0.6rem; }
+  .site .facts { grid-template-columns: repeat(3, minmax(0, 1fr)) max-content; } /* email on one line */
+}
+@media (min-width: 961px) and (max-width: 1050px) {
+  .site .site-title { font-size: 2.05vw; }
+  .site .nav-items { margin-right: -0.5rem; }
+  .site .nav-item { font-size: 0.875rem; padding-inline: 0.5rem; }
+}
+
+/* The weekly schedule as a list, on the same columns as the syllabus */
 .weeks { list-style: none; padding: 0; margin: 0; }
 .weeks li { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 0.35rem clamp(1.5rem, 4vw, 4rem); border-top: 1px solid var(--line); padding: 1rem 0; }
 .weeks li > div { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 3fr); gap: 0.35rem 2rem; }
@@ -126,7 +140,7 @@ body { font-size: 1.125rem; line-height: 1.55; overflow-x: clip; }
 .weeks .todo a { color: inherit; }
 .weeks .todo a:hover { color: var(--text); }
 
-/* Lecture titles start just past the end of the "Six weeks" title and stay on one line */
+/* Lecture titles stay on one line */
 @media (min-width: 961px) {
   .weeks li { grid-template-columns: clamp(8.5rem, 12.2vw, 11rem) minmax(0, 1fr); column-gap: 0; }
   .weeks li > div { grid-template-columns: minmax(0, 1fr) 14rem; column-gap: 1.5rem; }

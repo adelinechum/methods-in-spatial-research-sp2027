@@ -94,7 +94,7 @@ After completing the course participants will:
 
 All course tutorials and assignments will be posted here on the course website.
 
-Readings will be shared with enrolled students. Lecture slides are posted on the [Lecture Slides](/resources/lecture-slides/) page after each class.
+Readings are in the [course readings folder](https://drive.google.com/drive/folders/1K4TgblCy2MomDSMHLAnWaE8NQuAEItXn?usp=sharing). Lecture slides are posted on the [Lecture Slides](/resources/lecture-slides/) page after each class.
 
 ### 1/22 | Week 1 | Introduction to Critical GIS + Spatial Data Types
 

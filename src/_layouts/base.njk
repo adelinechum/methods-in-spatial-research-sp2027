@@ -14,14 +14,14 @@
     <a href="/" class="site-title">{{ site.title | replace("Spring 2027", '<span class="term">Spring 2027</span>') | safe }}</a>
     <nav class="main-nav">
       <div class="nav-items">
-        <a href="/" class="nav-item{% if page.url == '/' %} active{% endif %}">
-          <span class="nav-text">Home</span>
-        </a>
         <a href="/tutorials/" class="nav-item{% if '/tutorials/' in page.url %} active{% endif %}">
           <span class="nav-text">Tutorials</span>
         </a>
         <a href="/assignments/" class="nav-item{% if '/assignments/' in page.url %} active{% endif %}">
           <span class="nav-text">Assignments</span>
+        </a>
+        <a href="https://drive.google.com/drive/folders/1K4TgblCy2MomDSMHLAnWaE8NQuAEItXn?usp=sharing" class="nav-item external" target="_blank" rel="noopener noreferrer">
+          <span class="nav-text">Readings</span>
         </a>
         <a href="/resources/" class="nav-item{% if '/resources/' in page.url %} active{% endif %}">
           <span class="nav-text">Resources</span>
@@ -32,11 +32,6 @@
         <a href="https://calendar.app.google/nKvFTDMxef9V7tqE8" class="nav-item external" target="_blank" rel="noopener noreferrer">
           <span class="nav-text">Office Hours</span>
         </a>
-        {# TODO 2027: put in the real link, then delete this line and the closing line below to show this tab
-        <a href="https://drive.google.com/TODO-2027-course-drive" class="nav-item external" target="_blank" rel="noopener noreferrer">
-          <span class="nav-text">Drive</span>
-        </a>
-        #}
       </div>
     </nav>
   </header>

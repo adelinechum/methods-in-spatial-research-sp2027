@@ -19,11 +19,10 @@ home: true
 </section>
 
 <section class="wrap">
-  <h2 class="big">Six weeks</h2>
-  <ol class="weeks">
+  <ol class="weeks" aria-label="Weekly schedule">
   {% for r in s.rows %}
     <li>
-      <p class="when">{% if r[1] %}Week {{ r[1] }}<br>{% endif %}{{ r[0] }}</p>
+      <p class="when">{% if r[1] %}Week {{ r[1] }}{% else %}Final submission{% endif %}<br>{{ r[0] }}</p>
       <div>
         <div><h3>{% if r[1] %}<a href="#week-{{ r[1] }}">{{ r[2] | safe }}</a>{% else %}{{ r[2] | safe }}{% endif %}</h3>
         {% if item.data.todo[r[0]] %}<ul class="todo">{% for t in item.data.todo[r[0]] %}<li>{{ t | safe }}</li>{% endfor %}</ul>{% endif %}</div>
@@ -37,7 +36,7 @@ home: true
 <section class="wrap syllabus content-article">
   <h2 class="big">Syllabus</h2>
   {% for p in s.sections %}
-  <div class="part{% if p.weeks %} part-weeks{% endif %}">
+  <div class="part{% if p.weeks %} part-weeks{% endif %}"{% if p.weeks %} id="readings"{% endif %}>
     <h3 class="part-title">{{ p.title | safe }}</h3>
     <div class="part-body">{{ p.html | safe }}</div>
     {% for w in p.weeks %}
