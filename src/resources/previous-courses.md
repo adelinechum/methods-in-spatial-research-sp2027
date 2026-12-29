@@ -17,7 +17,3 @@ Course sites from earlier years, newest first. Older tutorials may use software 
 | Fall 2021 | [Methods in Spatial Research, Fall 2021](https://centerforspatialresearch.github.io/methods-in-spatial-research-fa2021/) | Dare Brawley |
 | Spring 2021 | [Methods in Spatial Research, Spring 2021](https://centerforspatialresearch.github.io/methods-in-spatial-research-sp2021/) | Dare Brawley |
 | Spring 2020 | [Methods in Spatial Research: Mapping in Public, Spring 2020](https://centerforspatialresearch.github.io/methods-in-spatial-research-sp2020/) | Carsten Rodin |
-
-## More tutorials
-
-- [Critical Methods in Spatial Research](https://centerforspatialresearch.github.io/methods-tools-in-spatial-research/) - A growing library of critical mapping and data visualization tutorials from the Center for Spatial Research.

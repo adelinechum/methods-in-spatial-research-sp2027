@@ -47,9 +47,8 @@ Friday 9-11 AM, Session A
 1.5 credits  
 300 Buell South
 
-{# TODO 2027: instructor email and office hours link #}
-adeline chum  
-Office hours by appointment.
+ac4626 (at) columbia (dot) edu  
+[Office hours by appointment](https://calendar.app.google/nKvFTDMxef9V7tqE8)
 
 ## Description
 

@@ -13,7 +13,7 @@ home: true
       {% set course = s.facts[1].split(', ') %}<div><dt>{{ course[0] }}</dt><dd>{{ course[1] | capitalize }}</dd></div>
       <div><dt>{{ s.facts[4] }}</dt><dd>{{ s.facts[2] }}</dd></div>
       <div><dt>{{ s.facts[3] }}</dt><dd>No prior experience required</dd></div>
-      <div><dt>{{ s.facts[5] }}</dt><dd>{{ s.facts[6] }}</dd></div>
+      <div><dt>{{ s.facts[5] }}</dt><dd>{{ s.facts[6] | safe }}</dd></div>
     </dl>
   </div>
 </section>

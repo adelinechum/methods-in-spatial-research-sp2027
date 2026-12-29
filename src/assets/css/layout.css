@@ -82,6 +82,8 @@ body { font-size: 1.125rem; line-height: 1.55; overflow-x: clip; }
 /* the title shows only in the top bar; this copy stays for screen readers */
 .site .hero h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; margin: 0; }
 .site .facts { margin-top: 0; font-size: 1rem; color: var(--muted); }
+.site .facts a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+.site .facts a:hover { color: var(--text); }
 .site .facts dt { font-weight: 400; color: var(--text); }
 .site .grid { gap: 2.75rem 1.5rem; }
 .site .card img { aspect-ratio: 3 / 2; filter: grayscale(1) brightness(.82); margin-bottom: 0.75rem; }
@@ -99,6 +101,7 @@ body { font-size: 1.125rem; line-height: 1.55; overflow-x: clip; }
 .site .content-article h3:not(.part-title) { font-size: 1.2rem; }
 .site .rows a { padding: 0.9rem 0; }
 .site .row-title { font-size: 1.25rem; letter-spacing: -0.005em; line-height: 1.25; }
+.site .row-note { display: block; margin-top: 0.25rem; color: var(--muted); }
 .site .rows a:hover .row-title, .site .card > a:hover h3 { text-decoration-thickness: 1px; }
 .site .part-body strong { color: var(--text); }
 @media (max-width: 960px) { .site.home .site-main { padding-top: 0.5rem; } .site .site-main { padding-top: 2.5rem; } }
@@ -130,8 +133,8 @@ body { font-size: 1.125rem; line-height: 1.55; overflow-x: clip; }
   .weeks h3 { white-space: nowrap; }
 }
 
-/* The term in the top bar title is not bold */
-.site-title .term { font-weight: 400; }
+/* The term in the top bar title is light: 300 is Helvetica Light. For thinner, use 100 with 'Helvetica Neue' */
+.site-title .term { font-weight: 300; }
 
 /* Opening image: the original three pictures, whole and in color, credits below */
 .opening { margin: 0; }
