@@ -17,6 +17,7 @@ todo:
     - "Baics and Meisterlin, “Zoning Before Zoning”"
     - "Wilson, “The Cartography of W.E.B. Du Bois’s Color Line”"
     - "Digital Scholarship Lab, <a href='https://dsl.richmond.edu/panorama/redlining/'><em>Mapping Inequality</em></a>"
+    - "Optional: Parshina-Kottas et al., <a href='https://www.nytimes.com/interactive/2021/05/24/us/tulsa-race-massacre.html'>“What the Tulsa Race Massacre Destroyed”</a>"
   "2/12":
     - "House, <a href='https://urbanomnibus.net/2019/05/stalking-smart-city/'>“Stalking the Smart City”</a>"
     - "Folder, <a href='http://www.italianlimes.net/'><em>Italian Limes</em></a>"
@@ -136,6 +137,10 @@ Wilson, Mabel. "The Cartography of W.E.B. Du Bois's Color Line" in *W.E.B. Du Bo
 Digital Scholarship Lab, University of Richmond. *Mapping Inequality.* 2015-ongoing.
 
 - Explore the [interactive maps](https://dsl.richmond.edu/panorama/redlining/) and be sure to read the introduction.
+
+Optional: Parshina-Kottas, Yuliya, Anjali Singhvi, Audra D.S. Burch, Troy Griggs, Mika Gröndahl, Lingdong Huang, Tim Wallace, Jeremy White, and Josh Williams. ["What the Tulsa Race Massacre Destroyed."](https://www.nytimes.com/interactive/2021/05/24/us/tulsa-race-massacre.html) *The New York Times*, May 24, 2021.
+
+- The [data files](https://github.com/nytimes/tulsa-1921-data) are public, if you would like to explore them.
 
 ### 2/12 | Week 4 | Making Data from Observation & Sensing
 
@@ -284,6 +289,8 @@ House, Brian. "Stalking the Smart City." Urban Omnibus, 2019.
 Kurgan, Laura. "Mapping Considered as a Problem of Theory and Practice." In Close up at a Distance: Mapping, Technology, and Politics, 9–18. Brooklyn, NY: Zone Books, 2013.
 
 Mörtenböck, Peter, and Helge Mooshammer, eds. Informal Market Worlds: The Architecture of Economic Pressure. Rotterdam: NAI010 Publishers, 2015.
+
+Parshina-Kottas, Yuliya, Anjali Singhvi, Audra D.S. Burch, Troy Griggs, Mika Gröndahl, Lingdong Huang, Tim Wallace, Jeremy White, and Josh Williams. "What the Tulsa Race Massacre Destroyed." The New York Times, May 24, 2021.
 
 Rankin, William. "Introduction: Territory and the Mapping Sciences" in After The Map: Cartography, Navigation, and the Transformation of Territory in the Twentieth Century. Chicago: University of Chicago Press, 2016.
 
