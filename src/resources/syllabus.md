@@ -27,6 +27,7 @@ todo:
     - "Optional: Lauriault and Wood, “GPS Tracings”"
   "2/19":
     - "Kurgan, “Mapping Considered as a Problem of Theory and Practice”"
+    - "Van Den Hoek and Scher, <a href='https://centerforspatialresearch.github.io/methods-tools-in-spatial-research/tutorials/MappingWarviaSatellite.html#limits'>“Mapping War by Satellite”</a> (Limitations section)"
     - "Review from week 2: Couclelis, “People Manipulate Objects”"
   "2/26":
     - "Watch: <a href='https://dsrny.com/project/in-plain-sight'><em>In Plain Sight</em></a>"
@@ -168,6 +169,10 @@ Optional: Lauriault, Tracey P., and Jeremy Wood. "GPS Tracings – Personal Cart
 
 Kurgan, Laura. "Mapping Considered as a Problem of Theory and Practice." 2013.
 
+Van Den Hoek, Jamon, and Corey Scher. ["Mapping War by Satellite: Conflict Urbanism in the Gaza Strip."](https://centerforspatialresearch.github.io/methods-tools-in-spatial-research/tutorials/MappingWarviaSatellite.html#limits) Center for Spatial Research.
+
+- Read the Limitations section.
+
 *Please also review from week 2: Couclelis, Helen. "People Manipulate Objects (but Cultivate Fields): Beyond the Raster-Vector Debate in GIS." 1992.*
 
 ### 2/26 | Week 6 | Maps & Narrative (last class)
@@ -293,6 +298,8 @@ Mörtenböck, Peter, and Helge Mooshammer, eds. Informal Market Worlds: The Arch
 Parshina-Kottas, Yuliya, Anjali Singhvi, Audra D.S. Burch, Troy Griggs, Mika Gröndahl, Lingdong Huang, Tim Wallace, Jeremy White, and Josh Williams. "What the Tulsa Race Massacre Destroyed." The New York Times, May 24, 2021.
 
 Rankin, William. "Introduction: Territory and the Mapping Sciences" in After The Map: Cartography, Navigation, and the Transformation of Territory in the Twentieth Century. Chicago: University of Chicago Press, 2016.
+
+Van Den Hoek, Jamon, and Corey Scher. "Mapping War by Satellite: Conflict Urbanism in the Gaza Strip." Center for Spatial Research, Columbia University.
 
 Williams, Sarah, Jacqueline Klopp, Daniel Orwa, Peter Waiganjo, and Adam White. "Digital Matatus: Using Mobile Technology to Visualize Informality." ACSA Annual Meeting Proceedings, The Expanding Periphery and the Migrating Center, 2015, 9.
 

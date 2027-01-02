@@ -164,6 +164,7 @@ Create a map using Landsat Satellite imagery that shows land use change over tim
   - north arrow (your map doesn't need to have north pointing vertically...)
   - citations for all data sources (please use Chicago style or an equivalent)
   - projection used
+- Answer the [four questions](/assignments/assignment05/#four-questions) on the Assignment 5 page, one sentence each
 
 
 ---

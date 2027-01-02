@@ -224,9 +224,12 @@ Use the Google Static Maps API to download satellite/aerial images for 20 - 100 
 
 Design a layout to present the images on one or more slides (or GIFs)
 
+Answer the [four questions](/assignments/assignment05/#four-questions) on the Assignment 5 page, one sentence each.
+
 Upload to Canvas: 
 - the csv file you used and 
 - a screenshot of the directory on your computer where you have saved your downloaded images 
+- your answers to the four questions
 
 ---
 Module by Dare Brawley, fall 2021. Updated by Adam Vosburgh, spring 2024.

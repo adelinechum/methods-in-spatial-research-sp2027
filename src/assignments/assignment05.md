@@ -11,7 +11,7 @@ published: true
 
 ### What
 
-Complete either tutorial 6 or 7, and complete the corresponding assignment:
+Complete either tutorial 6 or 7, and complete the corresponding assignment. Whichever you choose, also answer the [four questions](#four-questions) below.
 
 ### Tutorial 6: Making Data from Satellites
 
@@ -31,6 +31,7 @@ Your designed map composition must include:
 Submission Materials:
 
 - Your map/maps/gif
+- Your answers to the four questions below
 
 ### Tutorial 7: Making Data from Aerial Imagery:
 
@@ -43,10 +44,20 @@ Submission Materials:
 - The layout you designed (add this to Miro too)
 - The csv file you used and
 - A screenshot of the directory on your computer where you have saved your downloaded images
+- Your answers to the four questions below
+
+<h3 id="four-questions">Four Questions</h3>
+
+Answer each question in one sentence, whether you follow Tutorial 6 or Tutorial 7. For an example, see the [Limitations section](https://centerforspatialresearch.github.io/methods-tools-in-spatial-research/tutorials/MappingWarviaSatellite.html#limits) of "Mapping War by Satellite" from the Week 5 readings.
+
+1. What is your map or layout good for, and what shouldn't it be used for?
+2. What in your images could be mistaken for something it isn't? (For example, a season, a cloud or a shadow. For Tutorial 7, think about the date of each image, or what you can't tell from above.)
+3. What is another source you could check it against, and what might that source show differently?
+4. What would you need to see on the ground to be sure?
 
 ### Submission
 
-- Upload your work on Canvas (refer to specific instructions above)
+- Upload your work on Canvas (refer to specific instructions above), including your answers to the four questions
 - add your map to "Pin-Up Assignment 5" on the Miro board
 
 ### Optional additional exercise
